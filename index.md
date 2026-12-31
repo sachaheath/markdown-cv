@@ -49,10 +49,7 @@ __Wild Farm Alliance__
 
 __University of California, Davis. Department of Plant Sciences.__
 
-`2017`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture.  
-
-`2014`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture.  
-
+`2017, 2014`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture.  
 
 __Audubon California__
 
@@ -219,8 +216,12 @@ Riparian Habitat Joint Venture. 2001. Version 1.0. The riparian bird conservatio
 
 ## __Contributed Talks & Posters__
 
+`2026` __Heath, S. K.__, L. Stoneburner. Urban nature connections for people and biodiversity. Lightning Talk. Symposium on Social-Ecological Connectivity in California Cities. December 9, 2026. Berkeley, California.
+
 `2024` __Heath, S. K.__, M. Foley, K. Iknayan, V. Lee and S.Pang. Integrating science, planning, design, and authentic tribal and community engagement for multi-benefit nature-based solutions in urban landscapes. 8th International Conference URBIO: Urban Biodiversity and Design for Local Communities
 June 24 – 26, 2024, Columbia, Missouri. [Book of Abstracts](https://research-repository.uwa.edu.au/files/414063925/UrbanBiodiversityProceedingsFinal2024.pdf)
+
+`2022` Fogel, N. S., Miller-Stuttmann, N. E., Pearson, D. R., __Heath, S. K.__ Mutually beneficial collaborations between residential conservation programs and academic researchers: Lessons from St. Louis. Urban Ecosystem Research Consortium of Portland/Vancouver. Virtual Meeting, March 7, 2022. https://archives.pdx.edu/ds/psu/38018
 
 `2020` Robeck, E., __S. K. Heath__, A. Gamboa, S. A. Adalsteinsson. The red lines between us: How historic segregation in the city of St. Louis, Missouri, USA affects the distribution of data in iNaturalist. Entomological Society of America 2020 Annual (Virtual) Meeting.
 
