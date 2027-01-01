@@ -49,7 +49,7 @@ __Wild Farm Alliance__
 
 __University of California, Davis. Department of Plant Sciences.__
 
-`2017, 2014`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture.  
+`2014, 2017`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture.  
 
 __Audubon California__
 
@@ -60,21 +60,17 @@ __University of California, Davis. Department of Environmental Science and Polic
 
 `2016-2017`Graduate Student Researcher. Lab of Dr. Marcel Holyoak. 
 
-`2014`Teaching Assistant. Graduate course: Principles and Applications of Ecology. 
-
-`2013`Teaching Assistant. Graduate course: Principles and Applications of Ecology. 
+`2013, 2014`Teaching Assistant. Graduate course: Principles and Applications of Ecology. 
 
 
 __University of California Cooperative Extension, Division of Agriculture and Natural Resources.__
 
-`2016`Statistical Consultant. Lab of Rachel F. Long, Farm Advisor for Field Crops and Pest Management. 
-
-`2013`Lab Technician. Lab of Rachel F. Long, Farm Advisor for Field Crops and Pest Management.
+`2013, 2016`Lab Technician & Statistical Consultant. Lab of Rachel F. Long, Farm Advisor for Field Crops and Pest Management. 
 
 
 __Point Blue Conservation Science__
 
-`2008-2010`	Part-time staff ecologist. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
+`2008-2010`	Part-time Staff Ecologist while returned to graduate school. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
 `2000-2008`	Program Director. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
@@ -83,17 +79,13 @@ __Point Blue Conservation Science__
 `1997-1998`	Field Research Supervisor, Field Station Manager. Palomarin Field Station landbird demography study.
 
 
-__H. T. Harvey and Associates.__
+__Research Assistant for several organizations studying amazing critters in amazing places__
 
-`Austral summers, 1997-2000`	Research Assistant. Adélie Penguin Project, Antarctica. 
+`Austral summers, 1997-2000`Adélie Penguin Project, Antarctica. H. T. Harvey and Associates.
 
-__National Biological Service.__
+`Oct 1995, 1996`Steller’s Eider survival study, Alaska. National Biological Service.
 
-`Oct 1995, 1996`	Research Assistant. Steller’s Eider survival study, Alaska. 
-
-__U.S. Fish & Wildlife Service.__
-
-`1995`Research Assistant. California Condor Recovery Program. 
+`1995`Research Assistant. California Condor Recovery Program. U.S. Fish & Wildlife Service.
 
 ## __Fellowships__
 
