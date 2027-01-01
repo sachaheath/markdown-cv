@@ -47,25 +47,20 @@ __Wild Farm Alliance__
 `2018-2019`Independent Contractor. Collaborating researcher and co-author.
 
 
-__University of California, Davis. Department of Plant Sciences.__
-
-`2014, 2017`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture.  
-
 __Audubon California__
 
 `2016`Independent Contractor. Literature review and field research design.
 
 
-__University of California, Davis. Department of Environmental Science and Policy.__
+__University of California, Davis.__
 
-`2016-2017`Graduate Student Researcher. Lab of Dr. Marcel Holyoak. 
+`2016-2017`Graduate Student Researcher. Lab of Dr. Marcel Holyoak. Department of Environmental Science and Policy.
 
-`2013, 2014`Teaching Assistant. Graduate course: Principles and Applications of Ecology. 
+`2017, 2014`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture. Department of Plant Sciences.
 
+`2016, 2013`Lab Technician & Statistical Consultant. Lab of Rachel F. Long, Farm Advisor for Field Crops and Pest Management. UC Cooperative Extension, Division of Agriculture and Natural Resources.
 
-__University of California Cooperative Extension, Division of Agriculture and Natural Resources.__
-
-`2013, 2016`Lab Technician & Statistical Consultant. Lab of Rachel F. Long, Farm Advisor for Field Crops and Pest Management. 
+`2014, 2013`Teaching Assistant. Graduate course: Principles and Applications of Ecology. Department of Environmental Science and Policy.
 
 
 __Point Blue Conservation Science__
@@ -83,7 +78,7 @@ __Research Assistant for several organizations studying amazing critters in amaz
 
 `Austral summers, 1997-2000`Adélie Penguin Project, Antarctica. H. T. Harvey and Associates.
 
-`Oct 1995, 1996`Steller’s Eider survival study, Alaska. National Biological Service.
+`Oct 1996, 1995`Steller’s Eider survival study, Alaska. National Biological Service.
 
 `1995`Research Assistant. California Condor Recovery Program. U.S. Fish & Wildlife Service.
 
@@ -101,11 +96,11 @@ __Research Assistant for several organizations studying amazing critters in amaz
 
 ## __Awards & Honors__
 
-`2013, 2014, 2015` Henry A. Jastro Research Scholarship, University of California, Davis 
+`2015, 2014, 2013` Henry A. Jastro Research Scholarship, University of California, Davis 
 
 `2014` Jeffery and Marsha Gibeling Fellowship, University of California, Davis 
 
-`2013, 2014` Richard and Kate Faulkner Fellowship, University of California, Davis 
+`2014, 2013` Richard and Kate Faulkner Fellowship, University of California, Davis 
 
 `2012` First Place, Student Poster Contest, The Wildlife Society Western Section
 
