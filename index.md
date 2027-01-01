@@ -44,28 +44,28 @@ __Living Earth Collaborative, Washington University in St. Louis.__
 
 __Wild Farm Alliance__
 
-`2018-2019`Independent Contractor. Collaborating researcher and co-author.
+`2018-2019`Independent Contractor. Collaborating researcher and plan author.
 
 
 __Audubon California__
 
-`2016`Independent Contractor. Literature review and field research design.
+`2016`Independent Contractor. Literature review and study design.
 
 
 __University of California, Davis.__
 
-`2016-2017`Graduate Student Researcher. Lab of Dr. Marcel Holyoak. Dept. Environmental Science and Policy.
+`2016-2017`Graduate Student Researcher. Lab of Dr. Marcel Holyoak. Dept. Environmental Science & Policy.
 
-`2017, 2014`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture. Dept. Plant Sciences.
+`2017, 2014`Teaching Assistant. Introduction to Sustainable Agriculture. Dept. Plant Sciences.
 
-`2016, 2013`Lab Technician & Statistical Consultant. Lab of Rachel F. Long. UC Cooperative Extension, Div. Agriculture and Natural Resources.
+`2016, 2013`Lab Technician & Statistical Consultant. UC Cooperative Extension, Div. Agriculture & Natural Resources.
 
-`2014, 2013`Teaching Assistant. Graduate course: Principles and Applications of Ecology. Dept. Environmental Science and Policy.
+`2014, 2013`Teaching Assistant. Principles and Applications of Ecology. Dept. Environmental Science & Policy.
 
 
 __Point Blue Conservation Science__
 
-`2008-2010`	Staff Ecologist while in graduate school. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
+`2008-2010`	Staff Ecologist (returned to grad school). Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
 `2000-2008`	Program Director. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
