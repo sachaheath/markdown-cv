@@ -78,6 +78,8 @@ __Research Assistant for several organizations studying amazing critters in amaz
 
 `Austral summers, 1997-2000`Adélie Penguin Project, Antarctica. H. T. Harvey and Associates.
 
+`1996`	Palomarin Field Station landbird demography study. Point Reyes Bird Observatory.
+
 `Oct 1996, 1995`Steller’s Eider survival study, Alaska. National Biological Service.
 
 `1995`California Condor Recovery Program. U.S. Fish & Wildlife Service.
