@@ -203,8 +203,6 @@ Riparian Habitat Joint Venture. 2001. Version 1.0. The riparian bird conservatio
 
 ## __Contributed Talks & Posters__
 
-`2026` __Heath, S. K.__, L. Stoneburner. Urban nature connections for people and biodiversity. Lightning Talk. Symposium on Social-Ecological Connectivity in California Cities. December 9, 2026. Berkeley, California.
-
 `2024` __Heath, S. K.__, M. Foley, K. Iknayan, V. Lee and S.Pang. Integrating science, planning, design, and authentic tribal and community engagement for multi-benefit nature-based solutions in urban landscapes. 8th International Conference URBIO: Urban Biodiversity and Design for Local Communities
 June 24 – 26, 2024, Columbia, Missouri. [Book of Abstracts](https://research-repository.uwa.edu.au/files/414063925/UrbanBiodiversityProceedingsFinal2024.pdf)
 
@@ -243,6 +241,8 @@ June 24 – 26, 2024, Columbia, Missouri. [Book of Abstracts](https://research-r
 `1999` Ballard, G., G. Geupel, N. Nur, T. Gardali, and __S. K. Heath.__ Current breeding distribution of passerines in riparian habitat in California’s Central Valley and Eastern Sierra: Range reduction and predictive models of habitat features. 117th Stated Meeting of the American Ornithologists’ Union. Ithaca, NY. (co-presenter of poster with G. Ballard).
 
 ## __Invited Symposia, Seminars, & Workshops__
+
+`2026` __Heath, S. K.__, L. Stoneburner. Urban nature connections for people and biodiversity. Lightning Talk. Symposium on Social-Ecological Connectivity in California Cities. December 9, 2026. Berkeley, California.
 
 `2020` __Heath, S. K.__. Functional green spaces: The Bring Conservation Home program in the St. Louis metropolitan area. *Symposium: Creating and Designing Wildlife
 Friendly Cities*. The Wildlife Society 27th Annual Conference. Virtual Conference. 
