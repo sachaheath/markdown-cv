@@ -80,7 +80,9 @@ __Research Assistant for several organizations studying amazing critters in amaz
 
 `Oct 1996, 1995`Steller’s Eider survival study, Alaska. National Biological Service.
 
-`1995`Research Assistant. California Condor Recovery Program. U.S. Fish & Wildlife Service.
+`1995`California Condor Recovery Program. U.S. Fish & Wildlife Service.
+
+`1995`Cackling Canada Goose productivity study, Yukon-Kuskokwim Delta, Alaska. National Biological Service.
 
 ## __Fellowships__
 
