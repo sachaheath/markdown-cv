@@ -54,18 +54,18 @@ __Audubon California__
 
 __University of California, Davis.__
 
-`2016-2017`Graduate Student Researcher. Lab of Dr. Marcel Holyoak. Dept. of Environmental Science and Policy.
+`2016-2017`Graduate Student Researcher. Lab of Dr. Marcel Holyoak. Dept. Environmental Science and Policy.
 
-`2017, 2014`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture. Dept. of Plant Sciences.
+`2017, 2014`Teaching Assistant. Undergraduate course: Introduction to Sustainable Agriculture. Dept. Plant Sciences.
 
-`2016, 2013`Lab Technician & Statistical Consultant. Lab of Rachel F. Long. UC Cooperative Extension, Div. of Agriculture and Natural Resources.
+`2016, 2013`Lab Technician & Statistical Consultant. Lab of Rachel F. Long. UC Cooperative Extension, Div. Agriculture and Natural Resources.
 
-`2014, 2013`Teaching Assistant. Graduate course: Principles and Applications of Ecology. Dept. of Environmental Science and Policy.
+`2014, 2013`Teaching Assistant. Graduate course: Principles and Applications of Ecology. Dept. Environmental Science and Policy.
 
 
 __Point Blue Conservation Science__
 
-`2008-2010`	Part-time Staff Ecologist while returned to graduate school. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
+`2008-2010`	Staff Ecologist while in graduate school. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
 `2000-2008`	Program Director. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
