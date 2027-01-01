@@ -65,7 +65,7 @@ __University of California, Davis.__
 
 __Point Blue Conservation Science__
 
-`2008-2010`	Staff Ecologist (returned to grad school). Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
+`2008-2010`	Staff Ecologist while in graduate school. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
 `2000-2008`	Program Director. Eastern Sierra Nevada Program, Terrestrial Ecology Division.  
 
